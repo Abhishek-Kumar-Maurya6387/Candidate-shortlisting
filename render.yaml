@@ -30,7 +30,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        value: https://candidate-shortlisting-backend.onrender.com/api
+        value: https://candidate-shortlisting-if3m.onrender.com/api
     routes:
       - type: rewrite
         source: /*
