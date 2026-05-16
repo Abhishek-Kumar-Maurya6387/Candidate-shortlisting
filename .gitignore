@@ -1,0 +1,12 @@
+node_modules/
+dist/
+logs/
+.dist/
+.env
+backend/.env
+frontend/.env
+candidate-shortlisting/backend/.env
+candidate-shortlisting/frontend/.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

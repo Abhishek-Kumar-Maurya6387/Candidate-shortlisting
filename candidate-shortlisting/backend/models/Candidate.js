@@ -1,0 +1,13 @@
+const mongoose = require("mongoose");
+
+const CandidateSchema = new mongoose.Schema({
+  name: { type: String, required: true, trim: true },
+  email: { type: String, required: true, lowercase: true, trim: true },
+  skills: { type: [String], default: [] },
+  experience: { type: Number, required: true, min: 0 },
+  bio: { type: String, default: "" },
+  savedBy: [{ type: mongoose.Schema.Types.ObjectId, ref: "User" }],
+  createdAt: { type: Date, default: Date.now },
+});
+
+module.exports = mongoose.model("Candidate", CandidateSchema);
