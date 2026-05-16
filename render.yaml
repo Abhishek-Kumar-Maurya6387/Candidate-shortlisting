@@ -19,7 +19,7 @@ services:
       - key: OPENROUTER_API_KEY
         sync: false
       - key: FRONTEND_URL
-        value: https://candidate-shortlisting-frontend.onrender.com
+        value: https://candidate-shortlisting-1-bx77.onrender.com
 
   - type: web
     name: candidate-shortlisting-frontend
