@@ -2,7 +2,7 @@ services:
   - type: web
     name: candidate-shortlisting-backend
     runtime: node
-    rootDir: candidate-shortlisting/backend
+    rootDir: backend
     plan: free
     buildCommand: npm install
     startCommand: npm start
@@ -24,7 +24,7 @@ services:
   - type: web
     name: candidate-shortlisting-frontend
     runtime: static
-    rootDir: candidate-shortlisting/frontend
+    rootDir: frontend
     plan: free
     buildCommand: npm install && npm run build
     staticPublishPath: dist
